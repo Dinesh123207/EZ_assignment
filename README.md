@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="EZ_assignment — Project Banner" />
+</p>
+
 # EZ Assignment — Secure File Sharing
 
 ## Detailed Summary
